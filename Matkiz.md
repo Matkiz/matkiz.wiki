@@ -10,7 +10,7 @@ Child: Unknown
 
 ![Matkiz Picture](https://images.app.goo.gl/M7f5PcS9DhrPEGw8A)
 
-**[Ousman Sowe](https://www.musicinafrican.net/directory/matkiz)** popularly known as Matkiz is a West African (The Gambia) musical artist, body builder, entrepreneur and also a model.
+**[Ousman Sowe]** popularly known as Matkiz is a West African (The Gambia) musical artist, body builder, entrepreneur and also a model.
 He is the founder and CEO of Matkiz Worldwide Entertainment which is a (Record Label | Talent Management | Event Planner | General Equipment Dealer | Advertising and Marketing Agency| Software and Hardware Dealer |Branding and Rebranding Company).
 He is known for his unique relationship with people and appearance (dressing) and singing in the English languages, which is a universal tongue (language), pigeon English, little Wolof and Mandinka language.
 In 2010 he released his first song title Dance.
@@ -37,3 +37,9 @@ Here are some ideas to get you started:
 ♾ YouTube: https://www.youtube.com/@matkiz_
 
 ![Matkiz Picture](https://images.app.goo.gl/VMxrKo7s3DUchLQi9)
+
+
+Reference 
+[Music In Africa](https://www.musicinafrican.net/directory/matkiz)
+
+
